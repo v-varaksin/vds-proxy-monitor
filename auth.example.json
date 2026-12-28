@@ -1,0 +1,6 @@
+{
+  "secret_path": "replace-with-random-hex",
+  "salt": "replace-with-32-hex-chars",
+  "pass_hash": "replace-with-sha256-hash",
+  "cookie_key": "replace-with-64-hex-chars"
+}
